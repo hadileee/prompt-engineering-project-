@@ -1,0 +1,4 @@
+model_name,Correct,Total,Accuracy,Accuracy_Percent
+meta-llama/llama-3.1-8b-instruct,595,1183,0.5029585798816568,50.29585798816568
+mistralai/mixtral-8x7b-instruct,436,778,0.5604113110539846,56.041131105398456
+openai/gpt-4o-mini,409,538,0.7602230483271375,76.02230483271374
