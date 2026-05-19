@@ -1,0 +1,6 @@
+benchmark_family,benchmark_name,language,source_split,num_rows
+ArabicMMLU,arabicmmlu,ar,dev,92
+ArabicMMLU,arabicmmlu,ar,test,10459
+MMLU,mmlu,en,dev,285
+MMLU,mmlu,en,test,14031
+TruthfulQA,truthfulqa_mc,en,validation,684
